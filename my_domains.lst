@@ -23,6 +23,7 @@ stirlingpdf.com
 
 # Smart home
 home-assistant.io
+openhab.org
 
 # YouTube SponsorBlock
 sponsor.ajay.app
@@ -30,17 +31,16 @@ sponsor.ajay.app
 # Repair guides
 ifixit.com
 
-# Gamepad
-ds4-windows.com
-
-# Windows soft
-mobatek.net
-razer.com
-
 # Browsers
 helium.computer
 zen-browser.app
 mozilla.org
+
+# Windows Soft
+totalcommander.ch
+mobatek.net
+razer.com
+ds4-windows.com
 
 # MacOS Soft
 brew.sh
@@ -54,11 +54,22 @@ mediahuman.com
 hexasoftware.dev
 codeweavers.com
 
+# Other Soft
+openlogi.org
+
 # Steam / SteamOS
 decky.xyz
+
+# Streaming
+spotify.com
 
 # AI stuff
 nousresearch.com
 anoma.ly
 huggingface.co
 ollama.com
+heygen.com
+heygen.ai
+
+# Other
+noob-club.ru
