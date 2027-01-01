@@ -1,69 +1,87 @@
+# AI stuff
+anoma.ly
+heygen.ai
+heygen.com
+hermes-agent.io
+hermesagent.com
+huggingface.co
+nousresearch.com
+ollama.com
+
 # Android
 morphe.software
 
+# Browsers
+helium.computer
+mozilla.org
+zen-browser.app
+
 # CD Projekt Red
+cdpred.services
 cdprojektred.com
 cyberpunk.net
 thewitcher.com
-cdpred.services
 
 # Crypto
 trustwallet.com
+
+# Emulation
+armsx2.net
+retroachievements.org
 
 # Hostings
 luxhost.cc
 luxhost.net
 luxproxy.cc
 
+# Linux
+orchardlinux.org
+
 # Netbird
 # Чтобы работало корректно, нужно создать секцию bypass с доменом stun.netbird.io
 netbird.io
 
-# Tailscale
-tailscale.com
+# Other
+512pixels.net
+lotrproject.com
+lumiadb.com
+noob-club.ru
+openvpn.net
+tindie.com
 
 # Proxmox
 community-scripts.org
 stirlingpdf.com
 
-# Linux
-orchardlinux.org
+# Repair guides
+ifixit.com
 
 # Smart home
 home-assistant.io
 openhab.org
 
-# YouTube SponsorBlock
-sponsor.ajay.app
+# Soft
 
-# Repair guides
-ifixit.com
-
-# Browsers
-helium.computer
-zen-browser.app
-mozilla.org
-
-# Windows Soft
-totalcommander.ch
-mobatek.net
-razer.com
-ds4-windows.com
-
-# MacOS Soft
-brew.sh
-etcher.balena.io
+# MacOS
 booktrack.app
 bramble.sh
+brew.sh
+codeweavers.com
+etcher.balena.io
 freemacsoft.net
-scummvm.org
+hexasoftware.dev
 linearmouse.app
 mediahuman.com
-hexasoftware.dev
-codeweavers.com
+scummvm.org
 
-# Other Soft
+# Other
 openlogi.org
+
+# Windows
+ds4-windows.com
+mobatek.net
+razer.com
+totalcommander.ch
 
 # Steam / SteamOS
 decky.xyz
@@ -71,24 +89,8 @@ decky.xyz
 # Streaming
 spotify.com
 
-# AI stuff
-nousresearch.com
-anoma.ly
-huggingface.co
-ollama.com
-heygen.com
-hermes-agent.io
-hermesagent.com
-heygen.ai
+# Tailscale
+tailscale.com
 
-# Emulation
-armsx2.net
-retroachievements.org
-
-# Other
-noob-club.ru
-lotrproject.com
-lumiadb.com
-openvpn.net
-512pixels.net
-tindie.com
+# YouTube SponsorBlock
+sponsor.ajay.app
