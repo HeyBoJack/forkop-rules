@@ -19,15 +19,15 @@ luxproxy.cc
 # Чтобы работало корректно, нужно создать секцию bypass с доменом stun.netbird.io
 netbird.io
 
-# Authentication / Identity providers
-# auth0.com # Auth0 authentication platform (NetBird and other services)
-
 # Tailscale
 tailscale.com
 
-# Proxmox / Linux
+# Proxmox
 community-scripts.org
 stirlingpdf.com
+
+# Linux
+orchardlinux.org
 
 # Smart home
 home-assistant.io
@@ -87,3 +87,8 @@ retroachievements.org
 
 # Other
 noob-club.ru
+lotrproject.com
+lumiadb.com
+openvpn.net
+512pixels.net
+tindie.com
